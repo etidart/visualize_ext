@@ -1,0 +1,7 @@
+this script visualizes used/free blocks from a dumpe2fs dump
+
+inspired by <https://buredoranna.github.io/linux/ext4/2020/01/09/ext4-viz.html>
+
+usage:
+sudo dumpe2fs <dev file> > <dump file>
+python main.py <dump file> <output file>
